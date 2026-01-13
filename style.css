@@ -1,0 +1,16 @@
+/* Hero Section */
+.hero {
+  background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') center/cover no-repeat;
+  min-height: 100vh;
+}
+
+/* Navbar active link */
+.nav-link.active {
+  font-weight: bold;
+  color: #198754 !important;
+}
+
+/* Footer link hover */
+footer a:hover {
+  text-decoration: underline;
+}
